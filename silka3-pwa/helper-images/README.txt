@@ -1,1 +1,0 @@
-Opcjonalne zdjęcia pomocnicze
